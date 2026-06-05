@@ -1,0 +1,377 @@
+{
+  "talento_humano": {
+    "overview": {
+      "kpis": {
+        "total_colaboradores": 127,
+        "eficiencia_formativa_pct": 88,
+        "desempenio_promedio": 4.75,
+        "acreditacion_pct": 85
+      },
+      "resumen_dimension_3_planta_rotacion": [
+        {
+          "label": "Antigüedad Promedio",
+          "value": "6.8 años",
+          "valueClass": ""
+        },
+        {
+          "label": "Ingresos Mensuales",
+          "value": "+14",
+          "valueClass": "text-emerald-600"
+        },
+        {
+          "label": "Promociones Internas",
+          "value": "12.5%",
+          "valueClass": "text-blue-600"
+        },
+        {
+          "label": "Bajas Mensuales",
+          "value": "-8",
+          "valueClass": "text-red-500"
+        },
+        {
+          "label": "Contrato Indefinido",
+          "value": "342",
+          "valueClass": ""
+        },
+        {
+          "label": "Personal Discapacidad",
+          "value": "20",
+          "valueClass": ""
+        }
+      ],
+      "composicion_institucional": {
+        "segments": [
+          {
+            "label": "Académico",
+            "value": 51,
+            "color": "#2563eb"
+          },
+          {
+            "label": "Servicios",
+            "value": 15,
+            "color": "#ffbf00"
+          },
+          {
+            "label": "Admin",
+            "value": 45,
+            "color": "#22c55e"
+          },
+          {
+            "label": "Autoridad",
+            "value": 8,
+            "color": "#21c4c2"
+          }
+        ]
+      }
+    },
+    "capacitacion": {
+      "cumplimiento_mensual": [
+        {
+          "label": "ENE",
+          "value": 15
+        },
+        {
+          "label": "FEB",
+          "value": 18
+        },
+        {
+          "label": "MAR",
+          "value": 25
+        },
+        {
+          "label": "ABR",
+          "value": 29
+        },
+        {
+          "label": "MAY",
+          "value": 31
+        },
+        {
+          "label": "JUN",
+          "value": 40
+        },
+        {
+          "label": "JUL",
+          "value": 60
+        },
+        {
+          "label": "AGO",
+          "value": 75
+        },
+        {
+          "label": "SEP",
+          "value": 79
+        },
+        {
+          "label": "OCT",
+          "value": 84
+        },
+        {
+          "label": "NOV",
+          "value": 99
+        },
+        {
+          "label": "DIC",
+          "value": 100
+        }
+      ],
+      "registro_formacion_continua": [
+        {
+          "label": "Autoridades",
+          "value": 10,
+          "tone": "normal"
+        },
+        {
+          "label": "Personal Académico",
+          "value": 56,
+          "tone": "normal"
+        },
+        {
+          "label": "Personal Administrativo",
+          "value": 40,
+          "tone": "danger"
+        },
+        {
+          "label": "Personal de Servicios",
+          "value": 80,
+          "tone": "normal"
+        }
+      ]
+    },
+    "desempenio": {
+      "distribucion_desempenio": [
+        {
+          "label": "ALTO",
+          "pct": 75,
+          "color": "bg-emerald-500"
+        },
+        {
+          "label": "MEDIO",
+          "pct": 15,
+          "color": "bg-blue-600"
+        },
+        {
+          "label": "BAJO",
+          "pct": 10,
+          "color": "bg-red-500"
+        }
+      ],
+      "calificacion_promedio_institucional": 4.5,
+      "kpis": {
+        "aumento_salarial_anual_pct": 4.5,
+        "salario_promedio_usd": 750
+      }
+    },
+    "rotacion": {
+      "estadisticas_planta_docente": {
+        "tipo_contratacion": [
+          {
+            "label": "Tiempo Completo",
+            "value": 112
+          },
+          {
+            "label": "Hora Clase",
+            "value": 86
+          }
+        ],
+        "grados_academicos": [
+          {
+            "label": "Doctor",
+            "value": 4
+          },
+          {
+            "label": "Maestría",
+            "value": 19
+          },
+          {
+            "label": "Esp",
+            "value": 14
+          },
+          {
+            "label": "Lic/Ing",
+            "value": 90
+          }
+        ]
+      },
+      "perfil_sociodemografico": {
+        "resumen": [
+          {
+            "label": "Masculino",
+            "value": 185
+          },
+          {
+            "label": "Femenino",
+            "value": 215
+          },
+          {
+            "label": "Indefinido",
+            "value": 342
+          },
+          {
+            "label": "Definido",
+            "value": 58
+          }
+        ],
+        "personal_discapacidad": [
+          {
+            "label": "Masc",
+            "value": 8
+          },
+          {
+            "label": "Fem",
+            "value": 12
+          }
+        ],
+        "edades_distribucion": [
+          {
+            "label": "20–35",
+            "value": 15
+          },
+          {
+            "label": "36–50",
+            "value": 42
+          },
+          {
+            "label": "51+",
+            "value": 20
+          }
+        ]
+      },
+      "movilidad_mensual": {
+        "ingresos": {
+          "total": 14,
+          "detalle": [
+            {
+              "label": "Académico",
+              "value": 6
+            },
+            {
+              "label": "Admin",
+              "value": 8
+            }
+          ]
+        },
+        "bajas": {
+          "total": 8,
+          "detalle": [
+            {
+              "label": "Renuncias",
+              "value": 6
+            },
+            {
+              "label": "Despido",
+              "value": 1
+            },
+            {
+              "label": "Abandono",
+              "value": 1
+            }
+          ]
+        }
+      },
+      "desglose_nuevos_ingresos": {
+        "facultades": [
+          {
+            "label": "Ingeniería",
+            "value": 3
+          },
+          {
+            "label": "Economía",
+            "value": 2
+          },
+          {
+            "label": "Derecho",
+            "value": 1
+          },
+          {
+            "label": "Salud",
+            "value": 1
+          }
+        ],
+        "direcciones": [
+          {
+            "label": "Financiera",
+            "value": 2
+          },
+          {
+            "label": "Académica",
+            "value": 3
+          },
+          {
+            "label": "DTI",
+            "value": 1
+          },
+          {
+            "label": "Investigación",
+            "value": 1
+          }
+        ],
+        "unidades": [
+          {
+            "label": "Mantenimiento",
+            "value": 1
+          },
+          {
+            "label": "Seguridad",
+            "value": 1
+          }
+        ]
+      }
+    },
+    "reclutamiento": {
+      "kpis": {
+        "tiempo_promedio_contratacion_dias": 18,
+        "vacantes_cubiertas_pct": 92,
+        "candidatos_por_vacante": 12.5,
+        "contrataciones_internas_pct": 40,
+        "contrataciones_externas_pct": 60
+      }
+    },
+    "seguridad": {
+      "kpis": {
+        "tasa_accidentes_laborales": 2,
+        "dias_sin_accidente_incapacitante": 120,
+        "incidentes_reportados": 3,
+        "capacitacion_seguridad_pct": 98.5,
+        "personas_capacitadas": 46,
+        "horas_promedio_capacitacion": 12.4,
+        "inspecciones_realizadas": 12
+      }
+    },
+    "acreditacion": {
+      "kpis": {
+        "indicadores_totales_count": 48,
+        "cumplimiento_global_pct": 85,
+        "alertas_count": 3
+      },
+      "matriz": {
+        "rows": [
+          {
+            "dimension": "Dimensión 4: Proyección",
+            "criterio": "Criterio 4.1: Vinculación Social",
+            "indicador": "Impacto en comunidades vulnerables",
+            "asocType": "Proy",
+            "asociacion": "USOVerde Fase 2",
+            "estado": "Cumple"
+          },
+          {
+            "dimension": "Dimensión 2: Investigación",
+            "criterio": "Criterio 2.3: Publicaciones",
+            "indicador": "Papers publicados por año",
+            "asocType": "Prod",
+            "asociacion": "Artículo IEEE Nexus",
+            "estado": "En Proceso"
+          },
+          {
+            "dimension": "Dimensión 1: Docencia",
+            "criterio": "Criterio 1.5: Convenios Activos",
+            "indicador": "Movilidad estudiantil",
+            "asocType": "Conv",
+            "asociacion": "Erasmus+ 2024",
+            "estado": "No Cumple"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,814 @@
+{
+  "academica": {
+    "overview": {
+      "kpis": {
+        "total_activos_count": 4670,
+        "carreras_listadas_count": 15,
+        "total_alumnos_activos_count": 3350,
+        "promedio_anual_graduados_count": 350
+      },
+      "carreras_activas": {
+        "items": [
+          {
+            "facultad": "Facultad de Ciencias Jurídicas",
+            "carrera": "Licenciatura en Ciencias Jurídicas",
+            "activos": 221
+          },
+          {
+            "facultad": "Facultad de Ingeniería y Ciencias Naturales",
+            "carrera": "Ingeniería en Sistemas Computacionales",
+            "activos": 256
+          },
+          {
+            "facultad": "Facultad de Ingeniería y Ciencias Naturales",
+            "carrera": "Ingeniería Eléctrica",
+            "activos": 167
+          },
+          {
+            "facultad": "Facultad de Ingeniería y Ciencias Naturales",
+            "carrera": "Ingeniería en Agronegocios",
+            "activos": 235
+          },
+          {
+            "facultad": "Facultad de Ingeniería y Ciencias Naturales",
+            "carrera": "Ingeniería Industrial",
+            "activos": 372
+          },
+          {
+            "facultad": "Facultad de Ingeniería y Ciencias Naturales",
+            "carrera": "Técnico en Logística y Aduanas",
+            "activos": 204
+          },
+          {
+            "facultad": "Facultad de Ingeniería y Ciencias Naturales",
+            "carrera": "Técnico Superior en Ciencia de Datos",
+            "activos": 161
+          },
+          {
+            "facultad": "Facultad de Economía y Ciencias Sociales",
+            "carrera": "Licenciatura en Administración de Empresas",
+            "activos": 412
+          },
+          {
+            "facultad": "Facultad de Economía y Ciencias Sociales",
+            "carrera": "Licenciatura en Contaduría Pública",
+            "activos": 389
+          },
+          {
+            "facultad": "Facultad de Economía y Ciencias Sociales",
+            "carrera": "Licenciatura en Mercadeo",
+            "activos": 154
+          },
+          {
+            "facultad": "Facultad de Ciencias de la Salud",
+            "carrera": "Licenciatura en Psicología",
+            "activos": 471
+          },
+          {
+            "facultad": "Facultad de Ciencias de la Salud",
+            "carrera": "Técnico en Enfermería",
+            "activos": 209
+          },
+          {
+            "facultad": "Escuela de Educación",
+            "carrera": "Lic. en Educación Física, Deportes y Recreación",
+            "activos": 157
+          },
+          {
+            "facultad": "Escuela de Educación",
+            "carrera": "Licenciatura en Matemática",
+            "activos": 326
+          },
+          {
+            "facultad": "Escuela de Educación",
+            "carrera": "Licenciatura en Ciencias Naturales",
+            "activos": 48
+          },
+          {
+            "facultad": "Escuela de Educación",
+            "carrera": "Licenciatura en Lenguaje",
+            "activos": 42
+          }
+        ]
+      }
+    },
+    "planta_docente": {
+      "kpis": {
+        "docentes_hora_clase_count": 186,
+        "total_docentes_count": 234
+      },
+      "docentes_por_facultad": {
+        "items": [
+          {
+            "facultad": "Facultad de Ingeniería y Ciencias Naturales",
+            "tiempo_completo": 14,
+            "hora_clase": 52,
+            "total": 66
+          },
+          {
+            "facultad": "Facultad de Ciencias de la Salud",
+            "tiempo_completo": 10,
+            "hora_clase": 38,
+            "total": 48
+          },
+          {
+            "facultad": "Facultad de Ciencias Jurídicas",
+            "tiempo_completo": 8,
+            "hora_clase": 34,
+            "total": 42
+          },
+          {
+            "facultad": "Facultad de Economía y Ciencias Sociales",
+            "tiempo_completo": 12,
+            "hora_clase": 46,
+            "total": 58
+          },
+          {
+            "facultad": "Maestrías",
+            "tiempo_completo": 4,
+            "hora_clase": 16,
+            "total": 20
+          }
+        ]
+      },
+      "genero_docente": {
+        "items": [
+          {
+            "genero": "Masculino",
+            "cantidad": 132,
+            "color": "#2563eb"
+          },
+          {
+            "genero": "Femenino",
+            "cantidad": 102,
+            "color": "#ec4899"
+          }
+        ]
+      },
+      "resumen_ejecutivo": {
+        "items": [
+          {
+            "indicador": "Total de docentes",
+            "valor": 234,
+            "nota": "DTC + DHC"
+          },
+          {
+            "indicador": "Docentes tiempo completo",
+            "valor": 48,
+            "nota": "Contratación permanente"
+          },
+          {
+            "indicador": "Docentes hora clase",
+            "valor": 186,
+            "nota": "Contratación por horas"
+          },
+          {
+            "indicador": "Docentes masculinos",
+            "valor": 132,
+            "nota": "Recuento general"
+          },
+          {
+            "indicador": "Docentes femeninos",
+            "valor": 102,
+            "nota": "Recuento general"
+          }
+        ]
+      }
+    },
+    "desempenio_docente": {
+      "kpis": {
+        "evaluacion_docente_prom": 7.9,
+        "entrega_calificaciones_dias": 6.8,
+        "cobertura_dtc_pct": 93,
+        "estabilidad_docente_pct": 81
+      },
+      "rotacion_anual": {
+        "dtc_pct": 12,
+        "dhc_pct": 22
+      },
+      "participacion_institucional": {
+        "docentes_investigacion_pct": 18,
+        "docentes_proyeccion_social_pct": 24
+      },
+      "capacitaciones": {
+        "especialidad_prom": 1.6,
+        "academicas_prom": 2.4
+      },
+      "resumen_ejecutivo": {
+        "items": [
+          {
+            "indicador": "Nota promedio evaluación docente",
+            "valor": "8.7",
+            "nota": "Escala 0–10"
+          },
+          {
+            "indicador": "Tiempo de entrega de calificaciones",
+            "valor": "6.8 días",
+            "nota": "Menor es mejor"
+          },
+          {
+            "indicador": "Tasa de cobertura de asignaturas",
+            "valor": "93%",
+            "nota": "Cobertura total"
+          },
+          {
+            "indicador": "Índice de estabilidad docente",
+            "valor": "78%",
+            "nota": "Docentes recurrentes por ciclo"
+          },
+          {
+            "indicador": "Rotación anual DTC",
+            "valor": "12%",
+            "nota": "Menor es mejor"
+          },
+          {
+            "indicador": "Rotación anual DHC",
+            "valor": "22%",
+            "nota": "Menor es mejor"
+          },
+          {
+            "indicador": "Docentes que participan en investigación",
+            "valor": "18%",
+            "nota": "Participación institucional"
+          },
+          {
+            "indicador": "Docentes que participan en proyección social",
+            "valor": "24%",
+            "nota": "Participación institucional"
+          }
+        ]
+      }
+    },
+    "carga": {
+      "kpis": {
+        "estudiantes_por_docente": 32,
+        "secciones_por_docente": 4,
+        "tamano_promedio_grupo": 26.3,
+        "relacion_dtc_dhc_pct": 94
+      },
+      "carga_tipo_docente": {
+        "dtc": {
+          "horas_semana_prom": 18,
+          "secciones_prom": 3.2
+        },
+        "dhc": {
+          "horas_semana_prom": 8,
+          "secciones_prom": 2.1
+        }
+      },
+      "alertas": {
+        "sobrecupo_pct": 11,
+        "ocupacion_aula_pct": 82
+      },
+      "carga_cobertura_carrera": {
+        "items": [
+          {
+            "carrera": "Ingeniería en Sistemas Computacionales",
+            "secciones": 54,
+            "estudiantes": 1320,
+            "est_por_seccion": 24.4,
+            "est_por_docente": 24.4,
+            "cobertura_pct": 95,
+            "dtc_pct": 46,
+            "dhc_pct": 49
+          },
+          {
+            "carrera": "Ingeniería Industrial",
+            "secciones": 41,
+            "estudiantes": 980,
+            "est_por_seccion": 23.9,
+            "est_por_docente": 25.5,
+            "cobertura_pct": 92,
+            "dtc_pct": 44,
+            "dhc_pct": 48
+          },
+          {
+            "carrera": "Ingeniería en Agronegocios",
+            "secciones": 28,
+            "estudiantes": 610,
+            "est_por_seccion": 21.8,
+            "est_por_docente": 25,
+            "cobertura_pct": 96,
+            "dtc_pct": 52,
+            "dhc_pct": 44
+          },
+          {
+            "carrera": "Licenciatura en Ciencias Jurídicas",
+            "secciones": 66,
+            "estudiantes": 1580,
+            "est_por_seccion": 23.9,
+            "est_por_docente": 19.2,
+            "cobertura_pct": 93,
+            "dtc_pct": 39,
+            "dhc_pct": 54
+          },
+          {
+            "carrera": "Licenciatura en Administración de Empresas",
+            "secciones": 48,
+            "estudiantes": 1105,
+            "est_por_seccion": 23,
+            "est_por_docente": 24.8,
+            "cobertura_pct": 94,
+            "dtc_pct": 41,
+            "dhc_pct": 53
+          },
+          {
+            "carrera": "Ingeniería Eléctrica",
+            "secciones": 23,
+            "estudiantes": 420,
+            "est_por_seccion": 18.3,
+            "est_por_docente": 22.1,
+            "cobertura_pct": 97,
+            "dtc_pct": 58,
+            "dhc_pct": 39
+          }
+        ]
+      }
+    },
+    "estudiantes": {
+      "kpis": {
+        "total_estudiantes_activos_count": 3250,
+        "nuevo_ingreso_count": 712,
+        "equivalencias_absorcion_count": 210,
+        "uso_capacidad_pct": 86
+      },
+      "ingreso": {
+        "antiguos_count": 6080,
+        "nuevos_count": 980,
+        "especial_count": 165
+      },
+      "movimientos": {
+        "retiros_asignaturas_count": 540,
+        "retiros_carrera_count": 96,
+        "cambio_absorcion_count": 128
+      },
+      "asesorias": {
+        "realizadas_count": 620,
+        "solicitadas_max": 820,
+        "tasa_atencion_pct": 76
+      },
+      "ingreso_capacidad_carrera": {
+        "items": [
+          {
+            "carrera": "Ingeniería en Sistemas Computacionales",
+            "nuevo_ingreso": 180,
+            "capacidad": 220,
+            "ocupacion_pct": 82
+          },
+          {
+            "carrera": "Ingeniería Industrial",
+            "nuevo_ingreso": 150,
+            "capacidad": 180,
+            "ocupacion_pct": 83
+          },
+          {
+            "carrera": "Ciencias Jurídicas",
+            "nuevo_ingreso": 210,
+            "capacidad": 250,
+            "ocupacion_pct": 84
+          },
+          {
+            "carrera": "Administración de Empresas",
+            "nuevo_ingreso": 170,
+            "capacidad": 200,
+            "ocupacion_pct": 85
+          }
+        ]
+      }
+    },
+    "permanencia": {
+      "kpis": {
+        "retencion_interanual_pct": 92,
+        "desercion_pct": 7.5,
+        "retiros_asignaturas_pct": 7.3,
+        "indice_avance_academico_pct": 63
+      },
+      "carga_ciclo": {
+        "asignaturas_inscritas_prom": 5.1,
+        "asignaturas_aprobadas_prom": 4.2
+      },
+      "progreso_irregular": {
+        "progreso_irregular_pct": 22,
+        "tasa_retiros_asignatura_pct": 1.4,
+        "reincidencia_reprobacion_pct": 14
+      },
+      "promedios_academicos": {
+        "promedio_notas": 8.2,
+        "promedio_cum": 6.3
+      },
+      "permanencia_por_carrera": {
+        "items": [
+          {
+            "carrera": "Ingeniería en Sistemas Computacionales",
+            "activos": 1320,
+            "retencion_pct": 88,
+            "desercion_pct": 7.4,
+            "retiros": 92,
+            "inscritas": 5.2,
+            "aprobadas": 4.3
+          },
+          {
+            "carrera": "Ingeniería Industrial",
+            "activos": 980,
+            "retencion_pct": 85,
+            "desercion_pct": 9.2,
+            "retiros": 71,
+            "inscritas": 5.1,
+            "aprobadas": 4.1
+          },
+          {
+            "carrera": "Ingeniería en Agronegocios",
+            "activos": 610,
+            "retencion_pct": 90,
+            "desercion_pct": 6.1,
+            "retiros": 44,
+            "inscritas": 5,
+            "aprobadas": 4.4
+          },
+          {
+            "carrera": "Licenciatura en Ciencias Jurídicas",
+            "activos": 1580,
+            "retencion_pct": 84,
+            "desercion_pct": 10.1,
+            "retiros": 136,
+            "inscritas": 5.3,
+            "aprobadas": 4
+          }
+        ]
+      }
+    },
+    "rendimiento": {
+      "kpis": {
+        "aprobacion_global_pct": 95,
+        "reprobacion_global_pct": 5,
+        "reincidencia_reprobacion_pct": 13,
+        "nota_promedio_global": 7.1
+      },
+      "rendimiento_por_asignatura": {
+        "items": [
+          {
+            "asignatura": "Cálculo I",
+            "carrera": "Ing. Industrial",
+            "inscritos": 240,
+            "aprobacion_pct": 58,
+            "reprobacion_pct": 34,
+            "nota": 6.1
+          },
+          {
+            "asignatura": "Física I",
+            "carrera": "Ing. Eléctrica",
+            "inscritos": 120,
+            "aprobacion_pct": 61,
+            "reprobacion_pct": 29,
+            "nota": 6.4
+          },
+          {
+            "asignatura": "Estadística",
+            "carrera": "Ing. Sistemas",
+            "inscritos": 180,
+            "aprobacion_pct": 66,
+            "reprobacion_pct": 24,
+            "nota": 6.8
+          },
+          {
+            "asignatura": "Contabilidad I",
+            "carrera": "Adm. Empresas",
+            "inscritos": 210,
+            "aprobacion_pct": 69,
+            "reprobacion_pct": 21,
+            "nota": 7
+          }
+        ]
+      }
+    },
+    "egreso": {
+      "kpis": {
+        "egresados_totales_count": 600,
+        "graduados_totales_count": 580,
+        "tasa_titulacion_pct": 73,
+        "graduacion_oportuna_pct": 58
+      },
+      "egreso_graduacion_por_carrera": {
+        "items": [
+          {
+            "carrera": "Ing. Sistemas",
+            "egresados": 180,
+            "graduados": 132,
+            "titulacion_pct": 73,
+            "tiempo_anios": 1.8
+          },
+          {
+            "carrera": "Ing. Industrial",
+            "egresados": 150,
+            "graduados": 108,
+            "titulacion_pct": 72,
+            "tiempo_anios": 1.9
+          },
+          {
+            "carrera": "Ciencias Jurídicas",
+            "egresados": 220,
+            "graduados": 150,
+            "titulacion_pct": 68,
+            "tiempo_anios": 2.2
+          },
+          {
+            "carrera": "Adm. Empresas",
+            "egresados": 200,
+            "graduados": 150,
+            "titulacion_pct": 75,
+            "tiempo_anios": 1.7
+          }
+        ]
+      }
+    },
+    "empleabilidad": {
+      "kpis": {
+        "trabajos_graduacion_count": 200,
+        "aprobacion_trabajos_pct": 95,
+        "empleabilidad_graduados_pct": 75,
+        "tiempo_promedio_revision_meses": 7.1
+      },
+      "trabajo_graduacion_por_carrera": {
+        "items": [
+          {
+            "carrera": "Ing. Sistemas",
+            "trabajos": 120,
+            "aprobados_pct": 85,
+            "reprobados_pct": 5,
+            "revisiones": 2.4,
+            "tiempo_meses": 6.8
+          },
+          {
+            "carrera": "Ing. Industrial",
+            "trabajos": 95,
+            "aprobados_pct": 82,
+            "reprobados_pct": 7,
+            "revisiones": 2.9,
+            "tiempo_meses": 7.4
+          },
+          {
+            "carrera": "Ciencias Jurídicas",
+            "trabajos": 140,
+            "aprobados_pct": 78,
+            "reprobados_pct": 8,
+            "revisiones": 3.1,
+            "tiempo_meses": 8.2
+          }
+        ]
+      },
+      "tipo_empleo": {
+        "segments": [
+          {
+            "label": "Administrativo",
+            "value": 44,
+            "color": "#0ea5e9"
+          },
+          {
+            "label": "Operativo",
+            "value": 38,
+            "color": "#facc15"
+          },
+          {
+            "label": "Autoempleo",
+            "value": 18,
+            "color": "#22c55e"
+          }
+        ]
+      }
+    },
+    "investigacion": {
+      "kpis": {
+        "participacion_investigacion_count": 39,
+        "participacion_internacionalizacion_count": 42,
+        "programas_activos_count": 6,
+        "participacion_global_pct": 31.5
+      },
+      "distribucion_programas": {
+        "segments": [
+          {
+            "label": "Proyección social",
+            "value": 28,
+            "color": "#22c55e"
+          },
+          {
+            "label": "Deporte",
+            "value": 22,
+            "color": "#facc15"
+          },
+          {
+            "label": "Cultura",
+            "value": 18,
+            "color": "#0ea5e9"
+          },
+          {
+            "label": "Refuerzo académico",
+            "value": 20,
+            "color": "#8b5cf6"
+          },
+          {
+            "label": "Idiomas",
+            "value": 12,
+            "color": "#f87171"
+          }
+        ]
+      },
+      "participacion_por_area": {
+        "items": [
+          {
+            "area": "Proyección social",
+            "estudiantes": 820,
+            "participacion_pct": 11
+          },
+          {
+            "area": "Investigación",
+            "estudiantes": 310,
+            "participacion_pct": 4
+          },
+          {
+            "area": "Deporte",
+            "estudiantes": 540,
+            "participacion_pct": 7
+          },
+          {
+            "area": "Cultura",
+            "estudiantes": 420,
+            "participacion_pct": 6
+          },
+          {
+            "area": "Internacionalización",
+            "estudiantes": 180,
+            "participacion_pct": 2.5
+          }
+        ]
+      }
+    },
+    "infraestructura": {
+      "kpis": {
+        "aulas_estandar_count": 41,
+        "laboratorios_count": 8,
+        "ocupacion_promedio_pct": 42,
+        "horas_uso_total": 1300
+      },
+      "concurrencia_aulas": {
+        "dias": [
+          "Lun",
+          "Mar",
+          "Mié",
+          "Jue",
+          "Vie",
+          "Sáb",
+          "Dom"
+        ],
+        "items": [
+          {
+            "franja": "06:00–08:00",
+            "personas": [
+              180,
+              200,
+              190,
+              170,
+              150,
+              120,
+              60
+            ],
+            "aulas": [
+              10,
+              11,
+              11,
+              10,
+              9,
+              8,
+              4
+            ]
+          },
+          {
+            "franja": "08:00–10:00",
+            "personas": [
+              360,
+              380,
+              370,
+              350,
+              320,
+              220,
+              120
+            ],
+            "aulas": [
+              20,
+              21,
+              21,
+              20,
+              18,
+              12,
+              7
+            ]
+          },
+          {
+            "franja": "10:00–12:00",
+            "personas": [
+              460,
+              490,
+              480,
+              470,
+              430,
+              300,
+              160
+            ],
+            "aulas": [
+              26,
+              28,
+              27,
+              26,
+              24,
+              16,
+              9
+            ]
+          },
+          {
+            "franja": "18:00–20:30",
+            "personas": [
+              980,
+              1020,
+              1000,
+              990,
+              910,
+              520,
+              280
+            ],
+            "aulas": [
+              46,
+              48,
+              47,
+              47,
+              44,
+              24,
+              14
+            ]
+          }
+        ]
+      },
+      "uso_espacios": {
+        "items": [
+          {
+            "espacio": "Aulas estándar",
+            "cantidad": 42,
+            "ocupacion_pct": 72,
+            "horas": 820
+          },
+          {
+            "espacio": "Laboratorios informática",
+            "cantidad": 6,
+            "ocupacion_pct": 79,
+            "horas": 210
+          },
+          {
+            "espacio": "Laboratorios ciencias",
+            "cantidad": 4,
+            "ocupacion_pct": 66,
+            "horas": 160
+          },
+          {
+            "espacio": "Talleres",
+            "cantidad": 3,
+            "ocupacion_pct": 61,
+            "horas": 95
+          }
+        ]
+      }
+    },
+    "acreditacion": {
+      "kpis": {
+        "indicadores_totales_count": 45,
+        "cumplimiento_global_pct": 85,
+        "alertas_count": 3
+      },
+      "matriz": {
+        "rows": [
+          {
+            "dimension": "Dimensión 1: Docencia",
+            "criterio": "Criterio 1.1: Planta docente",
+            "indicador": "Suficiencia y estabilidad de la planta docente",
+            "asocType": "Acad",
+            "asociacion": "Planta docente académica",
+            "estado": "Cumple"
+          },
+          {
+            "dimension": "Dimensión 1: Docencia",
+            "criterio": "Criterio 1.2: Rendimiento académico",
+            "indicador": "Tasa de aprobación y reprobación por asignatura",
+            "asocType": "Acad",
+            "asociacion": "Rendimiento académico",
+            "estado": "En Proceso"
+          },
+          {
+            "dimension": "Dimensión 1: Docencia",
+            "criterio": "Criterio 1.3: Permanencia",
+            "indicador": "Retención, deserción y avance académico",
+            "asocType": "Acad",
+            "asociacion": "Permanencia estudiantil",
+            "estado": "Cumple"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "tecnologia": {
+    "overview": {
+      "kpis": {
+        "matricula_total": 12450,
+        "tasa_graduacion_pct": 84.2,
+        "movilidad_estudiantes_count": 50,
+        "ratio_equipo_estudiante": "1:4",
+        "plataformas_activas_count": 12,
+        "internet_promedio_usuario_mbps": 3.2
+      },
+      "eficiencia_recursos": {
+        "uso_plataformas_pct": 92,
+        "cobertura_wifi_pct": 85
+      },
+      "distribucion_usuarios": {
+        "total": 90,
+        "segments": [
+          {
+            "label": "Estudiantes",
+            "value": 70,
+            "color": "#2563eb"
+          },
+          {
+            "label": "Docentes",
+            "value": 30,
+            "color": "#10b981"
+          },
+          {
+            "label": "Adminitrativos",
+            "value": 45,
+            "color": "#ed5b0c"
+          }
+        ]
+      },
+      "indicadores_clave": [
+        {
+          "indicador": "Tasa de Graduación",
+          "dimension": "Estudiantes",
+          "valor": "84.2%",
+          "estado": "cumple"
+        },
+        {
+          "indicador": "Ratio Equipo-Estudiante",
+          "dimension": "Infraestructura",
+          "valor": "1:4",
+          "estado": "proceso"
+        },
+        {
+          "indicador": "Participación Movilidad",
+          "dimension": "Estudiantes",
+          "valor": "1.2%",
+          "estado": "nocumple"
+        },
+        {
+          "indicador": "Disponibilidad Sistemas",
+          "dimension": "Infraestructura",
+          "valor": "99.8%",
+          "estado": "cumple"
+        }
+      ]
+    },
+    "estudiantes": {
+      "graduacion": {
+        "kpis": {
+          "tasa_graduacion_pct": 88,
+          "total_graduados_anio": 1240,
+          "tiempo_promedio_anios": 5.2,
+          "programas_count": 24
+        },
+        "graduados_por_facultad": [
+          {
+            "label": "Ingeniería",
+            "value": 450
+          },
+          {
+            "label": "Ciencias",
+            "value": 320
+          },
+          {
+            "label": "Derecho",
+            "value": 210
+          },
+          {
+            "label": "Artes",
+            "value": 140
+          }
+        ],
+        "cohorte_historica": [
+          {
+            "label": "2020",
+            "value": 22
+          },
+          {
+            "label": "2021",
+            "value": 35
+          },
+          {
+            "label": "2022",
+            "value": 48
+          },
+          {
+            "label": "2023",
+            "value": 42
+          },
+          {
+            "label": "2024",
+            "value": 68
+          },
+          {
+            "label": "2025",
+            "value": 61
+          },
+          {
+            "label": "2026",
+            "value": 74
+          }
+        ]
+      },
+      "admision_matricula": {
+        "matricula_total_activa": 12450,
+        "variacion_interanual_pct": 5.2,
+        "tasa_admision_pct": 32,
+        "admitidos": 3450,
+        "postulantes": 10800,
+        "admision_bars": [
+          8,
+          18,
+          12,
+          22,
+          28,
+          16,
+          14
+        ],
+        "matricula_por_facultad": [
+          {
+            "label": "Ingeniería",
+            "value": 4000,
+            "display": "4k"
+          },
+          {
+            "label": "Salud",
+            "value": 3200,
+            "display": "3.2k"
+          },
+          {
+            "label": "Derecho",
+            "value": 2800,
+            "display": "2.8k"
+          }
+        ]
+      },
+      "movilidad_internacional": {
+        "kpis": {
+          "estudiantes_movilidad": 156,
+          "paises_destino": 18,
+          "programas_activos": 42,
+          "tasa_participacion_pct": 1.2
+        },
+        "movilidad_por_programa": [
+          {
+            "tipo_programa": "Intercambio Semestral",
+            "cantidad": 34,
+            "principal_destino": "España / Alemania / México"
+          },
+          {
+            "tipo_programa": "Pasantía de Investigación",
+            "cantidad": 41,
+            "principal_destino": "España / Alemania / México"
+          },
+          {
+            "tipo_programa": "Curso Corto",
+            "cantidad": 42,
+            "principal_destino": "España / Alemania / México"
+          },
+          {
+            "tipo_programa": "Doble Titulación",
+            "cantidad": 58,
+            "principal_destino": "España / Alemania / México"
+          }
+        ]
+      }
+    },
+    "infraestructura": {
+      "recursos_tecnologicos": {
+        "kpis": {
+          "ratio_equipo_estudiante": "1:4",
+          "ratio_equipo_docente": "1:1",
+          "ratio_equipo_investigador": "1.2:1",
+          "total_equipos_computo": 180
+        },
+        "equipos_bars": [
+          35,
+          42,
+          46,
+          51,
+          58,
+          63,
+          74
+        ]
+      },
+      "plataformas_digitales": {
+        "kpis": {
+          "plataformas_activas": 12,
+          "cursos_virtualizados_pct": 88,
+          "disponibilidad_sistema_pct": 99.98
+        }
+      },
+      "conectividad_internet": {
+        "kpis": {
+          "ancho_banda_total": "10 Gbps",
+          "promedio_usuario": "3.2 Mbps",
+          "cobertura_wifi_pct": 95
+        },
+        "distribucion_unidad_academica": [
+          {
+            "label": "Campus Central",
+            "value": 73
+          },
+          {
+            "label": "Facultad Salud",
+            "value": 93
+          },
+          {
+            "label": "Postgrados",
+            "value": 74
+          },
+          {
+            "label": "Biblioteca",
+            "value": 67
+          },
+          {
+            "label": "Admin",
+            "value": 89
+          },
+          {
+            "label": "Laboratorios",
+            "value": 91
+          }
+        ],
+        "promedio_disponibilidad_servicio_pct": 99.5,
+        "promedio_disponibilidad_periodo": "Enero 2024",
+        "disponibilidad_bars": [
+          55,
+          70,
+          62,
+          75,
+          68,
+          80,
+          78,
+          84,
+          83,
+          86,
+          88,
+          90
+        ]
+      }
+    },
+    "acreditacion": {
+      "kpis": {
+        "indicadores_totales_count": 72,
+        "cumplimiento_global_pct": 85,
+        "alertas_count": 3
+      },
+      "matriz": {
+        "rows": [
+          {
+            "dimension": "Dimensión 4: Proyección",
+            "criterio": "Criterio 4.1: Vinculación Social",
+            "indicador": "Impacto en comunidades vulnerables",
+            "asocType": "Proy",
+            "asociacion": "USOVerde Fase 2",
+            "estado": "Cumple"
+          },
+          {
+            "dimension": "Dimensión 2: Investigación",
+            "criterio": "Criterio 2.3: Publicaciones",
+            "indicador": "Papers publicados por año",
+            "asocType": "Prod",
+            "asociacion": "Artículo IEEE Nexus",
+            "estado": "En Proceso"
+          },
+          {
+            "dimension": "Dimensión 1: Docencia",
+            "criterio": "Criterio 1.5: Convenios Activos",
+            "indicador": "Movilidad estudiantil",
+            "asocType": "Conv",
+            "asociacion": "Erasmus+ 2024",
+            "estado": "No Cumple"
+          }
+        ]
+      }
+    }
+  }
+}

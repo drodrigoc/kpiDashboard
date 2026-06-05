@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\ING IVAN ALVARADO\\\\Documents\\\\Sistemas\\\\dashboard-system\\\\dashboard-system\" -Depth 2 -ErrorAction SilentlyContinue)",
+      "Bash(Select-Object FullName)",
+      "Bash(npm install *)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\ING IVAN ALVARADO\\\\Documents\\\\Sistemas\\\\dashboard-system\\\\dashboard-system\\\\backend\" | Where-Object { $_.Name -ne \"node_modules\" } | Select-Object Name)",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\ING IVAN ALVARADO\\\\Documents\\\\Sistemas\\\\dashboard-system\\\\dashboard-system\\\\backend\\\\middleware\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\ING IVAN ALVARADO\\\\Documents\\\\Sistemas\\\\dashboard-system\\\\dashboard-system\\\\backend\\\\routes\")"
+    ]
+  }
+}

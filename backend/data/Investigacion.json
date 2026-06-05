@@ -1,0 +1,356 @@
+{
+  "investigacion": {
+    "overview": {
+      "kpis": {
+        "proyectos_totales": 14,
+        "ejecucion_presupuestaria_pct": 84.2,
+        "publicaciones_2026": 12,
+        "convenios_activos": 15
+      },
+      "ejecucion_mensual_consolidada": [
+        {
+          "mes": "Ene",
+          "asignado": 5200,
+          "ejecutado": 4100
+        },
+        {
+          "mes": "Feb",
+          "asignado": 5200,
+          "ejecutado": 4800
+        },
+        {
+          "mes": "Mar",
+          "asignado": 7500,
+          "ejecutado": 6900
+        },
+        {
+          "mes": "Abr",
+          "asignado": 6100,
+          "ejecutado": 5800
+        },
+        {
+          "mes": "May",
+          "asignado": 8200,
+          "ejecutado": 8500
+        },
+        {
+          "mes": "Jun",
+          "asignado": 7800,
+          "ejecutado": 6200
+        },
+        {
+          "mes": "Jul",
+          "asignado": 8400,
+          "ejecutado": 7900
+        },
+        {
+          "mes": "Ago",
+          "asignado": 9000,
+          "ejecutado": 8700
+        },
+        {
+          "mes": "Sep",
+          "asignado": 8800,
+          "ejecutado": 8300
+        },
+        {
+          "mes": "Oct",
+          "asignado": 9200,
+          "ejecutado": 9100
+        },
+        {
+          "mes": "Nov",
+          "asignado": 9500,
+          "ejecutado": 9400
+        },
+        {
+          "mes": "Dic",
+          "asignado": 10000,
+          "ejecutado": 9800
+        }
+      ],
+      "distribucion_por_unidad": {
+        "total": 20,
+        "segments": [
+          {
+            "label": "DI",
+            "value": 12,
+            "color": "#2563eb"
+          },
+          {
+            "label": "CIDI",
+            "value": 5,
+            "color": "#8b5cf6"
+          },
+          {
+            "label": "CITAM",
+            "value": 3,
+            "color": "#10b981"
+          }
+        ]
+      }
+    },
+    "investigacion": {
+      "kpis": {
+        "inversion_ejecutada": 6700.25,
+        "tasa_finalizacion_pct": 80,
+        "meta_productos": 45
+      },
+      "proyectos_institucionales": [
+        {
+          "proyecto": "Impacto de IA en Educación",
+          "unidad": "DI",
+          "investigador": "Glenda Trejo",
+          "estado": "En ejecución",
+          "presupuesto_gastado": 4000
+        },
+        {
+          "proyecto": "Sistemas Fotovoltaicos",
+          "unidad": "CIDI",
+          "investigador": "Roberto R.",
+          "estado": "Finalizado",
+          "presupuesto_gastado": 1050
+        },
+        {
+          "proyecto": "Economía Circular Sonsonate",
+          "unidad": "CITAM",
+          "investigador": "Ana M.",
+          "estado": "Planificado",
+          "presupuesto_gastado": 150
+        }
+      ]
+    },
+    "ejecucion_financiera": {
+      "ejecucion_mensual_consolidada": [
+        {
+          "mes": "Ene",
+          "asignado": 5200,
+          "ejecutado": 4100
+        },
+        {
+          "mes": "Feb",
+          "asignado": 5200,
+          "ejecutado": 4800
+        },
+        {
+          "mes": "Mar",
+          "asignado": 7500,
+          "ejecutado": 6900
+        },
+        {
+          "mes": "Abr",
+          "asignado": 6100,
+          "ejecutado": 5800
+        },
+        {
+          "mes": "May",
+          "asignado": 8200,
+          "ejecutado": 0
+        },
+        {
+          "mes": "Jun",
+          "asignado": 7800,
+          "ejecutado": 0
+        },
+        {
+          "mes": "Jul",
+          "asignado": 8400,
+          "ejecutado": 0
+        },
+        {
+          "mes": "Ago",
+          "asignado": 9000,
+          "ejecutado": 0
+        },
+        {
+          "mes": "Sep",
+          "asignado": 8800,
+          "ejecutado": 0
+        },
+        {
+          "mes": "Oct",
+          "asignado": 9200,
+          "ejecutado": 0
+        },
+        {
+          "mes": "Nov",
+          "asignado": 9500,
+          "ejecutado": 0
+        },
+        {
+          "mes": "Dic",
+          "asignado": 10000,
+          "ejecutado": 0
+        }
+      ],
+      "totales": {
+        "asignado_total": 94400,
+        "ejecutado_total": 89300
+      }
+    },
+    "revista_integracion": {
+      "kpis": {
+        "numeros_publicados": 9,
+        "articulos_en_revision": 12,
+        "dias_para_cierre": 45
+      },
+      "seguimiento_editorial_anual": [
+        {
+          "title": "Vol. 13",
+          "meta": "Fecha publicada: Noviembre 2025",
+          "status": "Publicado",
+          "pct": 100,
+          "tone": "green"
+        },
+        {
+          "title": "Vol. 14",
+          "meta": "Fecha prevista: Noviembre 2026",
+          "status": "En proceso",
+          "pct": 65,
+          "tone": "blue"
+        }
+      ],
+      "kpis_calidad_editorial": [
+        {
+          "label": "Tasa de aceptación",
+          "value": "32%",
+          "tone": "blue"
+        },
+        {
+          "label": "Citas recibidas",
+          "value": "142",
+          "tone": "purple"
+        },
+        {
+          "label": "Descargas / mes",
+          "value": "2.1k",
+          "tone": "cyan"
+        },
+        {
+          "label": "Indexaciones",
+          "value": "5",
+          "tone": "green"
+        }
+      ]
+    },
+    "convenios": {
+      "kpis": {
+        "total_convenios": 5,
+        "vigentes": 3,
+        "internacionales": 1,
+        "actividades_activas": 21
+      },
+      "registro_instituciones_contraparte": [
+        {
+          "institucion": "Ministerio de Educación",
+          "tipo": "Nacional",
+          "vencimiento": "2025-12",
+          "estado": "Vigente"
+        },
+        {
+          "institucion": "Universidad de Madrid",
+          "tipo": "Internacional",
+          "vencimiento": "2026-06",
+          "estado": "Vigente"
+        },
+        {
+          "institucion": "ONG Plan El Salvador",
+          "tipo": "Nacional",
+          "vencimiento": "2024-01",
+          "estado": "Vencido"
+        }
+      ]
+    },
+    "citam": {
+      "kpis": {
+        "proyectos": 3,
+        "transferencias": 9,
+        "beneficiarios": 310,
+        "ejecucion_mensual_pct": 45
+      },
+      "monitoreo_proyectos_aplicados_experimentales": [
+        {
+          "proyecto": "Secado Solar de Granos",
+          "tipo": "Aplicada",
+          "asignado": 1200,
+          "ejecutado": 1100
+        },
+        {
+          "proyecto": "Control de Plagas Bio",
+          "tipo": "Experimental",
+          "asignado": 900,
+          "ejecutado": 450
+        }
+      ]
+    },
+    "cidi": {
+      "kpis": {
+        "proyectos": 2,
+        "transferencias": 5,
+        "beneficiarios": 104,
+        "ejecucion_mensual_pct": 15
+      },
+      "monitoreo_proyectos_aplicados_experimentales": [
+        {
+          "proyecto": "Sistema de Gestión Inteligente para Laboratorios",
+          "tipo": "Desarrollo",
+          "asignado": 1500,
+          "ejecutado": 1200
+        },
+        {
+          "proyecto": "Plataforma IoT para Monitoreo Ambiental",
+          "tipo": "Innovación",
+          "asignado": 1100,
+          "ejecutado": 850
+        },
+        {
+          "proyecto": "Prototipo de Aula Inmersiva VR",
+          "tipo": "Transferencia",
+          "asignado": 900,
+          "ejecutado": 620
+        },
+        {
+          "proyecto": "Dashboard Institucional de Indicadores Académicos",
+          "tipo": "Aplicada",
+          "asignado": 800,
+          "ejecutado": 780
+        }
+      ]
+    },
+    "acreditacion": {
+      "kpis": {
+        "indicadores_totales_count": 39,
+        "cumplimiento_global_pct": 85,
+        "alertas_count": 3
+      },
+      "matriz": {
+        "rows": [
+          {
+            "dimension": "Dimensión 4: Proyección",
+            "criterio": "Criterio 4.1: Vinculación Social",
+            "indicador": "Impacto en comunidades vulnerables",
+            "asocType": "Proy",
+            "asociacion": "USOVerde Fase 2",
+            "estado": "Cumple"
+          },
+          {
+            "dimension": "Dimensión 2: Investigación",
+            "criterio": "Criterio 2.3: Publicaciones",
+            "indicador": "Papers publicados por año",
+            "asocType": "Prod",
+            "asociacion": "Artículo IEEE Nexus",
+            "estado": "En Proceso"
+          },
+          {
+            "dimension": "Dimensión 1: Docencia",
+            "criterio": "Criterio 1.5: Convenios Activos",
+            "indicador": "Movilidad estudiantil",
+            "asocType": "Conv",
+            "asociacion": "Erasmus+ 2024",
+            "estado": "No Cumple"
+          }
+        ]
+      }
+    }
+  }
+}

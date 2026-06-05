@@ -1,0 +1,178 @@
+{
+  "calidad": {
+    "overview": {
+      "kpis": {
+        "cumplimiento_global_pct": 88,
+        "ejecucion_presupuestaria_pct": 82,
+        "docentes_cualificados_pct": 84,
+        "satisfaccion_empleadores_pct": 84,
+        "auditoria_financiera_pct": 84
+      },
+      "estados_objetivos_estrategicos": [
+        {
+          "label": "M1 (Gob)",
+          "value": 85
+        },
+        {
+          "label": "M4 (Est)",
+          "value": 90
+        },
+        {
+          "label": "M6 (Vin)",
+          "value": 65
+        },
+        {
+          "label": "Internac.",
+          "value": 55
+        }
+      ]
+    },
+    "internacionalizacion": {
+      "movilidad_participacion_estudiantil": {
+        "kpis": {
+          "movilizacion_estudiantes_count": 20,
+          "paises_activos_count": 5,
+          "acuerdos_activos_count": 84,
+          "presupuesto_asignado_usd": 120500
+        },
+        "tipos_actividades_academicas": [
+          {
+            "label": "Intercambio",
+            "active": true
+          },
+          {
+            "label": "Cursos Cortos",
+            "active": true
+          },
+          {
+            "label": "Pasantías",
+            "active": false
+          },
+          {
+            "label": "Estancias Académicas",
+            "active": false
+          },
+          {
+            "label": "Prácticas Profesionales",
+            "active": false
+          }
+        ]
+      },
+      "planes_estadisticas": {
+        "planes_movilidad_aprobados_count": 12,
+        "equiparacion_estudios_casos_count": 45,
+        "reconocimiento_academico_efectividad_pct": 98
+      },
+      "socios_convenios": {
+        "socios_estrategicos_count": 112,
+        "convenios_count": 84,
+        "cartas_entendimiento_count": 28
+      },
+      "movilidad_funcionarios": [
+        {
+          "label": "Docentes",
+          "pct": 75,
+          "meta_label": "75% meta"
+        },
+        {
+          "label": "Investigadores",
+          "pct": 75,
+          "meta_label": "75% meta"
+        },
+        {
+          "label": "Funcionarios",
+          "pct": 75,
+          "meta_label": "75% meta"
+        }
+      ],
+      "conocimiento_recursos": {
+        "publicaciones_conjuntas_count": 12,
+        "redes_congresos_count": 11,
+        "intercambio_tecnologico_estado": "Activo",
+        "uso_laboratorios_equipos_estado": "Compartido"
+      }
+    },
+    "gobierno_liderazgo": {
+      "kpis": {
+        "avance_plan_estrategico_pct": 85,
+        "finanzas_auditadas": "No",
+        "finanzas_auditadas_periodo": "2024",
+        "clima_organizacional_pct": 78,
+        "solvencia_economica_razon": 1.45
+      },
+      "normativa_autorregulacion": {
+        "normativas_vigentes_count": 45,
+        "consultas_comunidad_count": 12,
+        "auditorias_externas_count": 2,
+        "evaluacion_desempeno": [
+          {
+            "label": "Alta Dirección",
+            "pct": 78
+          },
+          {
+            "label": "Personal Institucional",
+            "pct": 76
+          }
+        ]
+      },
+      "satisfaccion_grupos_interes": {
+        "grupos": [
+          {
+            "label": "Estudiantes",
+            "pct": 88
+          },
+          {
+            "label": "Docentes",
+            "pct": 92
+          },
+          {
+            "label": "Administrativos",
+            "pct": 76
+          },
+          {
+            "label": "Empleadores",
+            "pct": 84
+          }
+        ],
+        "comunicacion_institucional": {
+          "percepcion_transparencia_rendicion_cuentas_pct": 81
+        }
+      }
+    },
+    "acreditacion": {
+      "kpis": {
+        "indicadores_totales_count": 40,
+        "cumplimiento_global_pct": 85,
+        "alertas_count": 3
+      },
+      "matriz": {
+        "rows": [
+          {
+            "dimension": "Dimensión 4: Proyección",
+            "criterio": "Criterio 4.1: Vinculación Social",
+            "indicador": "Impacto en comunidades vulnerables",
+            "asocType": "Proy",
+            "asociacion": "USOVerde Fase 2",
+            "estado": "Cumple"
+          },
+          {
+            "dimension": "Dimensión 2: Investigación",
+            "criterio": "Criterio 2.3: Publicaciones",
+            "indicador": "Papers publicados por año",
+            "asocType": "Prod",
+            "asociacion": "Artículo IEEE Nexus",
+            "estado": "En Proceso"
+          },
+          {
+            "dimension": "Dimensión 1: Docencia",
+            "criterio": "Criterio 1.5: Convenios Activos",
+            "indicador": "Movilidad estudiantil",
+            "asocType": "Conv",
+            "asociacion": "Erasmus+ 2024",
+            "estado": "No Cumple"
+          }
+        ]
+      }
+    }
+  }
+}

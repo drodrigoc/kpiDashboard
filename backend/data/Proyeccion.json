@@ -1,0 +1,141 @@
+{
+  "proyeccion_social": {
+    "overview": {
+      "kpis": {
+        "estudiantes_participantes": 1145,
+        "satisfaccion_beneficiarios_pct": 84.2,
+        "ejecucion_presupuesto_pct": 42,
+        "convenios_activos": 15
+      },
+      "cumplimiento_estrategico": [
+        {
+          "indicador": "Participación activa de estudiantes",
+          "asociacion": "C-7.1",
+          "estado": "CUMPLE"
+        },
+        {
+          "indicador": "Rendición presupuestaria de proyección",
+          "asociacion": "C-7.2",
+          "estado": "EN PROCESO"
+        },
+        {
+          "indicador": "Satisfacción de población beneficiaria",
+          "asociacion": "C-7.2",
+          "estado": "CUMPLE"
+        },
+        {
+          "indicador": "Pertinencia e Impacto Social misión/visión",
+          "asociacion": "C-7.3",
+          "estado": "EN PROCESO"
+        }
+      ]
+    },
+    "gestion_estudiantil": {
+      "kpis": {
+        "estudiantes_proyeccion": 1145,
+        "beneficiarios_externos": 860,
+        "testimonios_beneficiarios": 32,
+        "testimonios_estudiantes": 18,
+        "convenios_vinculacion": 15,
+        "actividades_comunitarias": 41
+      }
+    },
+    "transparencia": {
+      "kpis": {
+        "programas_proyeccion": 13,
+        "actividades_programas": 48,
+        "actividades_por_programa": 4,
+        "beneficiarios_programas": 1850,
+        "beneficiarios_por_programa": 154,
+        "convenios_sociales": 21,
+        "docentes_participantes": 36,
+        "investigadores_participantes": 14,
+        "satisfaccion_beneficiarios_pct": 92,
+        "actividades_divulgacion": 17,
+        "indicador_impacto": 78,
+        "recursos_comunicacion": 11,
+        "satisfaccion_usuarios_pct": 88,
+        "participaciones_foros": 9,
+        "instituciones_relacionadas": 25,
+        "publicaciones_opinion": 6
+      }
+    },
+    "pertinencia": {
+      "kpis": {
+        "proyectos_responsabilidad_social": 13,
+        "proyectos_participacion_universitaria": 9,
+        "certificados_comunidad_academica": 73,
+        "convenios_organizaciones_comunitarias": 18
+      }
+    },
+    "convenios": {
+      "kpis": {
+        "convenios_organizaciones_externas": 40,
+        "actividades_comunales": 128,
+        "convenios_nacionales_internacionales": 12,
+        "instituciones_relacion_trabajo": 34
+      }
+    },
+    "presupuesto": {
+      "distribucion_recursos": [
+        {
+          "criterio": "7.1 Gestión Institucional",
+          "monto": 45000,
+          "porcentaje": 40,
+          "color": "blue"
+        },
+        {
+          "criterio": "7.2 Transparencia y Comunicación",
+          "monto": 28000,
+          "porcentaje": 40,
+          "color": "purple"
+        },
+        {
+          "criterio": "7.3 Pertinencia e Impacto",
+          "monto": 39500,
+          "porcentaje": 20,
+          "color": "green"
+        }
+      ],
+      "resumen_financiero": {
+        "inversion_total": 112500,
+        "pendiente": 15200
+      }
+    },
+    "acreditacion": {
+      "kpis": {
+        "indicadores_totales": 40,
+        "cumplimiento_global_pct": 85,
+        "alertas": 3
+      },
+      "matriz": {
+        "rows": [
+          {
+            "dimension": "Dimensión 4: Proyección",
+            "criterio": "Criterio 4.1: Vinculación Social",
+            "indicador": "Impacto en comunidades vulnerables",
+            "asocType": "Proy",
+            "asociacion": "USOVerde Fase 2",
+            "estado": "Cumple"
+          },
+          {
+            "dimension": "Dimensión 2: Investigación",
+            "criterio": "Criterio 2.3: Publicaciones",
+            "indicador": "Papers publicados por año",
+            "asocType": "Prod",
+            "asociacion": "Artículo IEEE Nexus",
+            "estado": "En Proceso"
+          },
+          {
+            "dimension": "Dimensión 1: Docencia",
+            "criterio": "Criterio 1.5: Convenios Activos",
+            "indicador": "Movilidad estudiantil",
+            "asocType": "Conv",
+            "asociacion": "Erasmus+ 2024",
+            "estado": "No Cumple"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "administracion": {
+    "overview": {
+      "kpis": {
+        "cumplimiento_institucional_pct": 80,
+        "ocupacion_campus_pct": 82,
+        "tramites_resueltos_pct": 98,
+        "indicadores_verde_count": 10
+      },
+      "charts": {
+        "cumplimiento_mensual": [
+          {
+            "label": "ENE",
+            "value": 50
+          },
+          {
+            "label": "FEB",
+            "value": 18
+          },
+          {
+            "label": "MAR",
+            "value": 25
+          },
+          {
+            "label": "ABR",
+            "value": 29
+          },
+          {
+            "label": "MAY",
+            "value": 31
+          },
+          {
+            "label": "JUN",
+            "value": 40
+          },
+          {
+            "label": "JUL",
+            "value": 60
+          },
+          {
+            "label": "AGO",
+            "value": 75
+          },
+          {
+            "label": "SEP",
+            "value": 79
+          },
+          {
+            "label": "OCT",
+            "value": 84
+          },
+          {
+            "label": "NOV",
+            "value": 99
+          },
+          {
+            "label": "DIC",
+            "value": 100
+          }
+        ]
+      },
+      "donut": {
+        "total": 3300,
+        "segments": [
+          {
+            "label": "Cumplido",
+            "value": 70,
+            "color": "#2563eb"
+          },
+          {
+            "label": "En progreso",
+            "value": 20,
+            "color": "#22c55e"
+          },
+          {
+            "label": "No cumple",
+            "value": 10,
+            "color": "#f06610"
+          }
+        ]
+      }
+    },
+    "infraestructura": {
+      "kpis": {
+        "area_total_m2": 42000,
+        "aulas_disponibles_count": 124,
+        "laboratorios_activos_count": 18,
+        "zonas_verdes_arboles_count": 850
+      },
+      "detalle_por_edificio": {
+        "edificios": [
+          {
+            "edificio": "Edificio A",
+            "aulas": 24,
+            "oficinas": 12,
+            "equipamiento": "Proyector, SmartBoard",
+            "acEstado": "Operativo",
+            "acBtu": "24,000 BTU"
+          },
+          {
+            "edificio": "Edificio B",
+            "aulas": 30,
+            "oficinas": 15,
+            "equipamiento": "Laboratorios High-End",
+            "acEstado": "Operativo",
+            "acBtu": "36,000 BTU"
+          },
+          {
+            "edificio": "Edificio C",
+            "aulas": 18,
+            "oficinas": 8,
+            "equipamiento": "Estudios, Taller",
+            "acEstado": "Operativo",
+            "acBtu": "18,000 BTU"
+          }
+        ]
+      },
+      "recursos_y_seguridad": {
+        "recursos": [
+          {
+            "icon": "➤",
+            "label": "Parqueo Carros",
+            "value": "450 plazas",
+            "tone": "normal"
+          },
+          {
+            "icon": "➤",
+            "label": "Parqueo Motos",
+            "value": "120 plazas",
+            "tone": "normal"
+          },
+          {
+            "icon": "!",
+            "label": "Extintores",
+            "value": "84 unidades",
+            "tone": "danger"
+          },
+          {
+            "icon": "➤",
+            "label": "Baños totales",
+            "value": "62 servicios",
+            "tone": "normal"
+          }
+        ]
+      }
+    },
+    "acreditacion": {
+      "kpis": {
+        "indicadores_totales_count": 40,
+        "cumplimiento_global_pct": 85,
+        "alertas_count": 3
+      },
+      "matriz": {
+        "rows": [
+          {
+            "dimension": "Dimensión 4: Proyección",
+            "criterio": "Criterio 4.1: Vinculación Social",
+            "indicador": "Impacto en comunidades vulnerables",
+            "asocType": "Proy",
+            "asociacion": "USOVerde Fase 2",
+            "estado": "No Cumple"
+          },
+          {
+            "dimension": "Dimensión 2: Investigación",
+            "criterio": "Criterio 2.3: Publicaciones",
+            "indicador": "Papers publicados por año",
+            "asocType": "Prod",
+            "asociacion": "Artículo IEEE Nexus",
+            "estado": "En Proceso"
+          }
+        ]
+      }
+    }
+  }
+}

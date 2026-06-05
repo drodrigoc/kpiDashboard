@@ -1,0 +1,669 @@
+{
+  "estudiantes_graduados": {
+    "overview": {
+      "kpis": {
+        "becados_activos_count": 132,
+        "antiguo_ingreso_count": 2850,
+        "nuevo_ingreso_count": 450,
+        "acreditacion_pct": 85
+      },
+      "indicadores_clave": {
+        "items": [
+          {
+            "key": "meta_admision",
+            "icon": "🎯",
+            "title": "Meta Admisión",
+            "subtitle": "Documentación completa",
+            "rightTop": "92%",
+            "rightBottom": "Alto",
+            "rightBottomTone": "good"
+          }
+        ]
+      },
+      "donut": {
+        "segments": [
+          {
+            "label": "Antiguo ingreso",
+            "value": 2000,
+            "color": "#2563eb"
+          },
+          {
+            "label": "Nuevo ingreso",
+            "value": 680,
+            "color": "#22c55e"
+          }
+        ]
+      }
+    },
+    "becas": {
+      "kpis": {
+        "total_becados_count": 81,
+        "programas_activos_count": 8,
+        "becados_en_servicio_social_count": 310
+      },
+      "becados_por_carrera_anio": {
+        "items": [
+          {
+            "label": "Ingeniería de Sistemas - Año 1",
+            "value": 45,
+            "max": 100
+          },
+          {
+            "label": "Ingeniería de Sistemas - Año 2",
+            "value": 60,
+            "max": 100
+          }
+        ]
+      },
+      "tipos_beca": {
+        "items": [
+          {
+            "label": "Excelencia Académica",
+            "count": 450
+          },
+          {
+            "label": "Socioeconómica",
+            "count": 520
+          },
+          {
+            "label": "Deportiva",
+            "count": 13
+          }
+        ]
+      }
+    },
+    "bienestar": {
+      "kpis": {
+        "participacion_clubes_count": 92,
+        "desercion_clubes_pct": 4.1,
+        "eventos_realizados_count": 22,
+        "participantes_eventos_count": 1850
+      },
+      "clubes": {
+        "items": [
+          {
+            "club": "Teatro Camaleones",
+            "inscritos": 45,
+            "desercion_pct": 5.2,
+            "status": "Activo"
+          },
+          {
+            "club": "Música",
+            "inscritos": 120,
+            "desercion_pct": 2.1,
+            "status": "Activo"
+          },
+          {
+            "club": "Literatura",
+            "inscritos": 35,
+            "desercion_pct": 11.5,
+            "status": "Inactivo"
+          },
+          {
+            "club": "Gamer",
+            "inscritos": 180,
+            "desercion_pct": 1.5,
+            "status": "Activo"
+          },
+          {
+            "club": "Cultura",
+            "inscritos": 160,
+            "desercion_pct": 3,
+            "status": "Inactivo"
+          },
+          {
+            "club": "Frikis",
+            "inscritos": 1,
+            "desercion_pct": 0,
+            "status": "Activo"
+          }
+        ]
+      }
+    },
+    "servicio_social": {
+      "kpis": {
+        "aptos_sse_count": 1500,
+        "finalizados_count": 720,
+        "servicio_ambiental_count": 15,
+        "en_proceso_count": 807
+      },
+      "resumen": {
+        "inscritos_pct": 100,
+        "inscritos_count": 850,
+        "en_proceso_pct": 95,
+        "en_proceso_count": 807,
+        "finalizados_pct": 84,
+        "finalizados_count": 720
+      }
+    },
+    "proyeccion_social": {
+      "kpis": {
+        "proyectos_activos_count": 10,
+        "instituciones_visitadas_count": 10,
+        "comunidades_atendidas_count": 8,
+        "beneficiarios_total_count": 4650
+      },
+      "programas": {
+        "nexus": {
+          "instituciones_visitadas_count": 15,
+          "estudiantes_beneficiados_count": 3000,
+          "presupuesto_usd": 3000,
+          "ejecutado_usd": 2000,
+          "ejecucion_pct": 66
+        },
+        "usoverde": {
+          "comunidades_atendidas_count": 8,
+          "personas_beneficiadas_count": 1450,
+          "presupuesto_usd": 14000,
+          "ejecutado_usd": 8500,
+          "ejecucion_pct": 60
+        }
+      },
+      "charts": {
+        "impacto_comparativo": [
+          {
+            "label": "Instituciones (Nexus)",
+            "values": [
+              5,
+              10,
+              20
+            ],
+            "max": 20
+          },
+          {
+            "label": "Beneficiarios (Nexus)",
+            "values": [
+              1800,
+              2500,
+              3000
+            ],
+            "max": 4000
+          },
+          {
+            "label": "Comunidades (USOVerde)",
+            "values": [
+              3,
+              5,
+              8
+            ],
+            "max": 10
+          },
+          {
+            "label": "Beneficiarios (USOVerde)",
+            "values": [
+              600,
+              1200,
+              1450
+            ],
+            "max": 1500
+          }
+        ]
+      }
+    },
+    "deportes": {
+      "kpis": {
+        "disciplinas_activas_count": 10,
+        "atletas_seleccion_count": 145,
+        "uso_gimnasio_pct": 75,
+        "torneos_count": 4
+      },
+      "disciplinas": {
+        "items": [
+          {
+            "label": "Fútbol",
+            "count": 120
+          },
+          {
+            "label": "Baloncesto",
+            "count": 95
+          },
+          {
+            "label": "Voleibol",
+            "count": 80
+          },
+          {
+            "label": "Ajedrez",
+            "count": 45
+          },
+          {
+            "label": "Karate",
+            "count": 4
+          }
+        ]
+      },
+      "logros": {
+        "items": [
+          {
+            "label": "1er Lugar Fútbol Sala"
+          },
+          {
+            "label": "2do Lugar Ajedrez"
+          }
+        ],
+        "ciclo": "Ciclo 01-2026"
+      }
+    },
+    "graduados": {
+      "kpis": {
+        "graduados_count": 450,
+        "egresados_count": 510,
+        "empleabilidad_pct": 88,
+        "participacion_alumni_eventos_count": 120
+      },
+      "charts": {
+        "asistencia_alumni_trimestral": [
+          {
+            "label": "Q1",
+            "value": 120
+          },
+          {
+            "label": "Q2",
+            "value": 125
+          },
+          {
+            "label": "Q3",
+            "value": 0
+          },
+          {
+            "label": "Q4",
+            "value": 0
+          }
+        ]
+      }
+    },
+    "admision": {
+      "kpis": {
+        "preuniversitario_inscritos_count": 1250,
+        "reingresos_count": 180,
+        "tiempo_respuesta_horas": 24,
+        "desercion_ingreso_pct": 12
+      },
+      "comparativos": {
+        "nuevo_ingreso_total": {
+          "title": "Total Nuevo Ingreso",
+          "tone": "blue",
+          "values": [
+            980,
+            1120,
+            1280
+          ],
+          "labels": [
+            "2024",
+            "2025",
+            "2026"
+          ],
+          "max": 1500
+        },
+        "preuniversitario": {
+          "title": "Preuniversitario",
+          "tone": "blue",
+          "values": [
+            620,
+            710,
+            840
+          ],
+          "labels": [
+            "2024",
+            "2025",
+            "2026"
+          ],
+          "max": 1000
+        },
+        "exoneraciones": {
+          "title": "Exoneraciones",
+          "tone": "green",
+          "values": [
+            95,
+            110,
+            130
+          ],
+          "labels": [
+            "2024",
+            "2025",
+            "2026"
+          ],
+          "max": 200
+        },
+        "equivalencias": {
+          "title": "Equivalencias",
+          "tone": "blue",
+          "values": [
+            60,
+            72,
+            85
+          ],
+          "labels": [
+            "2024",
+            "2025",
+            "2026"
+          ],
+          "max": 120
+        },
+        "reingresos": {
+          "title": "Reingresos",
+          "tone": "blue",
+          "values": [
+            140,
+            160,
+            180
+          ],
+          "labels": [
+            "2024",
+            "2025",
+            "2026"
+          ],
+          "max": 250
+        }
+      },
+      "tabla_carreras": {
+        "title": "Gestión Académica por Carrera",
+        "columns": [
+          "Carrera",
+          "Pre-U",
+          "Exonerados",
+          "Equivalencias",
+          "Reingresos"
+        ],
+        "rows": [
+          [
+            "Ingeniería en Sistemas",
+            320,
+            45,
+            12,
+            25
+          ],
+          [
+            "Ingeniería Eléctrica",
+            180,
+            20,
+            8,
+            16
+          ],
+          [
+            "Ingeniería Industrial",
+            210,
+            24,
+            10,
+            18
+          ],
+          [
+            "Agronegocios",
+            130,
+            12,
+            6,
+            10
+          ],
+          [
+            "Idiomas",
+            240,
+            30,
+            8,
+            18
+          ]
+        ]
+      },
+      "alertas": {
+        "items": [
+          {
+            "tone": "danger",
+            "label": "Riesgo económico",
+            "value": "15 casos"
+          },
+          {
+            "tone": "warning",
+            "label": "Riesgo geográfico",
+            "value": "8 casos"
+          },
+          {
+            "tone": "info",
+            "label": "Documentación incompleta",
+            "value": "21 casos"
+          }
+        ]
+      },
+      "procedencia": {
+        "title": "Instituciones de Procedencia",
+        "segments": [
+          {
+            "label": "Públicos",
+            "value": 62,
+            "color": "#2563eb"
+          },
+          {
+            "label": "Privados",
+            "value": 28,
+            "color": "#22c55e"
+          },
+          {
+            "label": "Otros",
+            "value": 10,
+            "color": "#a855f7"
+          }
+        ],
+        "top_instituciones": {
+          "items": [
+            {
+              "name": "Inst. Nacional Central",
+              "value": 145
+            },
+            {
+              "name": "Col. Sagrado Corazón",
+              "value": 82
+            },
+            {
+              "name": "Comp. Edu. San Francisco",
+              "value": 64
+            },
+            {
+              "name": "Liceo Salvadoreño",
+              "value": 38
+            },
+            {
+              "name": "Centro Escolar República",
+              "value": 27
+            }
+          ]
+        }
+      },
+      "canales_captacion": {
+        "title": "Canales de Captación",
+        "items": [
+          {
+            "icon": "🔗",
+            "title": "Redes Sociales",
+            "subtitle": "Facebook, Instagram, TikTok",
+            "pct": 45,
+            "tone": "blue"
+          },
+          {
+            "icon": "🏫",
+            "title": "Visitas a Colegios",
+            "subtitle": "Ferias vocacionales y charlas",
+            "pct": 25,
+            "tone": "purple"
+          },
+          {
+            "icon": "💬",
+            "title": "Referencia (Boca a boca)",
+            "subtitle": "Amigos, familiares, exalumnos",
+            "pct": 20,
+            "tone": "green"
+          },
+          {
+            "icon": "🌐",
+            "title": "Sitio Web / Buscadores",
+            "subtitle": "Google Search, Página institucional",
+            "pct": 10,
+            "tone": "amber"
+          }
+        ]
+      },
+      "residencia": {
+        "title": "Lugar de Residencia",
+        "items": [
+          {
+            "label": "Zona Urbana (Local)",
+            "pct": 65,
+            "color": "bg-emerald-500"
+          },
+          {
+            "label": "Zona Rural (Aledaña)",
+            "pct": 25,
+            "color": "bg-blue-500"
+          },
+          {
+            "label": "Otros Departamentos",
+            "pct": 10,
+            "color": "bg-violet-500"
+          }
+        ]
+      },
+      "condicion_laboral": {
+        "title": "Condición Laboral",
+        "total": "65%",
+        "segments": [
+          {
+            "label": "Trabaja",
+            "value": 35,
+            "color": "#2563eb"
+          },
+          {
+            "label": "No trabaja",
+            "value": 65,
+            "color": "#22c55e"
+          }
+        ],
+        "mensaje": "Mayor incidencia laboral en Administración de Empresas"
+      }
+    },
+    "datos_generales": {
+      "kpis": {
+        "nps_global": 72,
+        "estudiantes_riesgo_count": 156,
+        "mallas_irregulares_pct": 12,
+        "pasantias_activas_count": 120
+      },
+      "satisfaccion": {
+        "items": [
+          {
+            "label": "Nuevo Ingreso",
+            "value": 82
+          },
+          {
+            "label": "Activos",
+            "value": 78
+          },
+          {
+            "label": "Graduados",
+            "value": 65
+          }
+        ]
+      },
+      "seguimiento_desercion": {
+        "segments": [
+          {
+            "label": "Con Seguimiento",
+            "value": 45,
+            "color": "#22c55e"
+          },
+          {
+            "label": "Sin Seguimiento",
+            "value": 55,
+            "color": "#ef4444"
+          }
+        ]
+      },
+      "pasantias_mentorias": {
+        "pasantes_activos_count": 68,
+        "mentores_activos_count": 45,
+        "empresas_aliadas": {
+          "items": [
+            {
+              "initials": "MS",
+              "name": "Microsoft El Salvador",
+              "tag": "12 Pasantes",
+              "tagTone": "blue"
+            },
+            {
+              "initials": "BA",
+              "name": "Banco Agrícola",
+              "tag": "8 Pasantes",
+              "tagTone": "green"
+            },
+            {
+              "initials": "TI",
+              "name": "Tigo (Millicom)",
+              "tag": "15 Pasantes",
+              "tagTone": "blue"
+            },
+            {
+              "initials": "AV",
+              "name": "Almacenes Vidrí",
+              "tag": "6 Pasantes",
+              "tagTone": "green"
+            },
+            {
+              "initials": "SI",
+              "name": "Superintendencia",
+              "tag": "4 Pasantes",
+              "tagTone": "blue"
+            }
+          ]
+        }
+      },
+      "inscritos_por_ciclo": {
+        "nuevo_ingreso": {
+          "values": [
+            60,
+            64,
+            68
+          ],
+          "max": 100
+        },
+        "antiguo_ingreso": {
+          "values": [
+            70,
+            73,
+            78
+          ],
+          "max": 100
+        }
+      }
+    },
+    "acreditacion": {
+      "kpis": {
+        "indicadores_totales_count": 45,
+        "cumplimiento_global_pct": 85,
+        "alertas_count": 3
+      },
+      "matriz": {
+        "rows": [
+          {
+            "dimension": "Dimensión 4: Proyección",
+            "criterio": "Criterio 4.1: Vinculación Social",
+            "indicador": "Impacto en comunidades vulnerables",
+            "asocType": "Proy",
+            "asociacion": "USOVerde Fase 2",
+            "estado": "Cumple"
+          },
+          {
+            "dimension": "Dimensión 2: Investigación",
+            "criterio": "Criterio 2.3: Publicaciones",
+            "indicador": "Papers publicados por año",
+            "asocType": "Prod",
+            "asociacion": "Artículo IEEE Nexus",
+            "estado": "En Proceso"
+          },
+          {
+            "dimension": "Dimensión 1: Docencia",
+            "criterio": "Criterio 1.5: Convenios Activos",
+            "indicador": "Movilidad estudiantil",
+            "asocType": "Conv",
+            "asociacion": "Erasmus+ 2024",
+            "estado": "No Cumpleeee"
+          }
+        ]
+      }
+    }
+  }
+}
